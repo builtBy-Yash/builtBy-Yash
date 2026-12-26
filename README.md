@@ -45,6 +45,16 @@ public:
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
+
+</div>
+
+---
+
 ## 🛠️ My Developer Arsenal
 
 <div align="center">
@@ -115,16 +125,6 @@ public:
 <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=builtBy-Yash&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=4"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
 
 </div>
 
