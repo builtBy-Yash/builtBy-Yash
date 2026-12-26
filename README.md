@@ -1,27 +1,163 @@
-# 💫 About Me:
-👋 Hey, I'm Yash! A CSE student passionate about technology, coding and building innovative projects.<br><br>🔭 I'm currently working on personal projects and improving my developer portfolio.<br><br>👯 I'm looking to collaborate on AI, web development, game development and open-source projects.<br><br>🤝 I'm looking for help with advanced DSA, system design and scalable applications.<br><br>🌱 I'm currently learning Java, Data Structures & Algorithms, and exploring AI/ML.<br><br>💬 Ask me about C, C++, Python, Unity, and my development projects.<br><br>⚡ Fun fact: I enjoy building games as much as playing them!<br><br>🚀 Turning ideas into reality, one commit at a time.
 
+<!-- HEADER -->
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yash.kh44) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-khare-0b18563bb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yashkhare2006@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:A855F7&height=220&section=header&text=Yash%20Khare&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Think.%20Code.%20Build.%20Repeat.&descAlignY=58&descSize=20" width="100%"/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=builtBy-Yash&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=builtBy-Yash&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=builtBy-Yash&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://github.com/builtBy-Yash">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Yash;Computer+Science+Student;Aspiring+Software+Engineer;AI+%26+Game+Development+Enthusiast;Turning+Ideas+Into+Code" alt="Typing SVG"/>
+</a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=builtBy-Yash&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Profile Views](https://komarev.com/ghpvc/?username=builtBy-Yash&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=builtBy-Yash&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=builtBy-Yash&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+```cpp
+class Developer {
+public:
+    string name = "Yash Khare";
+    string username = "builtBy-Yash";
+    string role = "Computer Science Student";
+
+    vector<string> interests = {
+        "Software Development",
+        "Artificial Intelligence",
+        "Game Development",
+        "Problem Solving"
+    };
+
+    string currentFocus = "DSA, Java & AI/ML";
+    string motto = "Build. Break. Learn. Repeat.";
+};
+```
+
+- 🔭 Building personal projects and improving my developer portfolio.
+- 🌱 Exploring AI/ML, Java and Data Structures & Algorithms.
+- 🤝 Open to collaborating on innovative and open-source projects.
+- 🎮 Passionate about both playing and developing games.
+- ⚡ Always curious about how things work behind the scenes.
+
+---
+
+## 🛠️ My Developer Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,cs&theme=dark"/>
+
+### Web Development & Databases
+
+<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark"/>
+
+### AI & Game Development
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,unity&theme=dark"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,pr&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 Projects I've Built
+
+| Project | Description | Domain |
+| :--- | :--- | :--- |
+| 🧠 **DocMind AI** | AI-powered document summarization and Q&A | Artificial Intelligence |
+| 🎯 **PathFinder** | Adaptive study planner with quizzes and learning materials | EdTech |
+| 📊 **YouTube Engagement Analyzer** | Analyzing audience engagement patterns | Data Analytics |
+| 🎮 **Unity FPS Game** | First-person shooter built using Unity and C# | Game Development |
+| 🕹️ **Multiplayer Cube Game** | Multiplayer game development experiment | Game Development |
+| 💰 **Millionaire Quiz** | Interactive quiz game built with Python | Python |
+
+> More projects are currently in development.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.shion.dev/api?username=builtBy-Yash&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&bg_color=0D001A"/>
+
+<img width="48%" src="https://streak-stats.demolab.com/?user=builtBy-Yash&theme=midnight-purple&hide_border=true&background=0D001A"/>
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=builtBy-Yash&theme=midnight-purple&hide_border=true&layout=compact&bg_color=0D001A"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=builtBy-Yash&bg_color=0D001A&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=builtBy-Yash&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=4"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/yash-khare-0b18563bb">
+<img src="https://img.shields.io/badge/LinkedIn-581C87?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/builtBy-Yash">
+<img src="https://img.shields.io/badge/GitHub-581C87?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 Developer Philosophy
+
+*"Every great project starts with curiosity and a single line of code."*
+
+<br/>
+
+**Thanks for stopping by!**
+
+⭐ Explore my repositories and feel free to connect.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:A855F7&height=120&section=footer" width="100%"/>
+
+</div>
